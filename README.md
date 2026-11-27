@@ -285,7 +285,7 @@ slotbook/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone sowjanyaks
+git clone https://github.com/Sowjanya-83/SlotBook
 cd slotbook
 ```
 
